@@ -1,0 +1,97 @@
+<ohs-shell crumb="Cotizaciones">
+  <div class="page-content">
+    <div class="flex items-center justify-between mb-4">
+      <h1>Cotizaciones</h1>
+      <button ohs-btn variant="primary" (click)="onNuevaCotizacion()" [disabled]="creating()">
+        {{ creating() ? 'Creando...' : 'Nueva cotización' }}
+      </button>
+    </div>
+
+    <!-- Búsqueda -->
+    <div class="field mb-4" style="max-width:320px">
+      <input
+        class="field-input"
+        type="text"
+        placeholder="Buscar por folio…"
+        (input)="onBuscar($any($event.target).value)"
+      />
+    </div>
+
+    @if (error()) {
+      <div class="alert alert-error">{{ error() }}</div>
+    }
+
+    <!-- Tabla -->
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Folio</th>
+            <th>Estado</th>
+            <th>Fecha creación</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          @if (listLoading()) {
+            <tr>
+              <td colspan="4" style="text-align:center;padding:24px;color:var(--ohs-fg-muted)">
+                Cargando…
+              </td>
+            </tr>
+          } @else if (cotizaciones().length === 0) {
+            <tr>
+              <td colspan="4" style="text-align:center;padding:24px;color:var(--ohs-fg-muted)">
+                Aún no has creado cotizaciones. Crea la primera para comenzar.
+              </td>
+            </tr>
+          } @else {
+            @for (row of cotizaciones(); track row.numeroFolio) {
+              <tr>
+                <td class="mono">{{ row.numeroFolio }}</td>
+                <td>
+                  <span class="badge" [class]="badgeClass(row.estadoCotizacion)">
+                    {{ row.estadoCotizacion }}
+                  </span>
+                </td>
+                <td>{{ row.createdAt | date:'dd MMM yyyy':'':'es' }}</td>
+                <td>
+                  <button ohs-btn variant="ghost" size="sm" (click)="onVerCotizacion(row.numeroFolio)">
+                    Ver
+                  </button>
+                </td>
+              </tr>
+            }
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Paginación simple -->
+    @if (totalPages() > 1) {
+      <div class="flex gap-2 mt-4">
+        <button
+          ohs-btn
+          variant="secondary"
+          size="sm"
+          [disabled]="page() === 0"
+          (click)="onPageChange(page() - 1)"
+        >
+          Anterior
+        </button>
+        <span style="align-self:center;font-size:12px;color:var(--ohs-fg-muted)">
+          Página {{ page() + 1 }} de {{ totalPages() }}
+        </span>
+        <button
+          ohs-btn
+          variant="secondary"
+          size="sm"
+          [disabled]="page() >= totalPages() - 1"
+          (click)="onPageChange(page() + 1)"
+        >
+          Siguiente
+        </button>
+      </div>
+    }
+  </div>
+</ohs-shell>

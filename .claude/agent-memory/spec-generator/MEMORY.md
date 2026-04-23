@@ -1,0 +1,6 @@
+- [Project: Cotizador de Daños ASDD Workflow](project_cotizador_asdd.md) — ASDD 3-microservice architecture, SPEC lifecycle, key specs generated
+- [User: Samuel (spec generator role)](user_samuel.md) — Senior software architect, generates ASDD specs for insurance damage quotation system
+- [Stack Migration: FastAPI → Spring Boot 3.4](project_stack_migration.md) — Replatformed to Java 21 + Spring Boot 3.4 + PostgreSQL 16 as of 2026-04-20
+- [Generated Specs Index](generated-specs-index.md) — tracking of specs generated with patterns and dependencies
+- [ASDD Domain Terminology](domain-terminology.md) — canonical terms for quotes system (folio, estado_cotizacion, ubicacion, etc.)
+- [Arquitectura de Cotizador de Daños](project-cotizador-arquitectura.md) — Stack FastAPI+Motor, convenciones y capas (LEGACY — pre-migration)

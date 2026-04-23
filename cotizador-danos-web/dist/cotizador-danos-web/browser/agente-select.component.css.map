@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/ui/general-info/components/agente-select.component.css"],
+  "sourcesContent": [".agente-loading {\n  display: flex;\n  align-items: center;\n  color: var(--ohs-fg-muted);\n  font-style: italic;\n}\n\n.agente-error {\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,WAAS;AACT,eAAa;AACb,SAAO,IAAI;AACX,cAAY;AACd;AAEA,CAAC;AACC,WAAS;AACT,kBAAgB;AAChB,OAAK;AACP;",
+  "names": []
+}

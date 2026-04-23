@@ -1,0 +1,20 @@
+@if (isOpen) {
+  <div class="modal-backdrop">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="conflict-title">
+      <div class="modal-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+        </svg>
+      </div>
+      <h2 id="conflict-title" class="modal-title">Conflicto de edicion</h2>
+      <p class="modal-message">
+        Otro usuario modifico este registro mientras lo editabas.
+        Debes recargar la version mas reciente para continuar.
+      </p>
+      <div class="modal-actions">
+        <button class="btn secondary" type="button" (click)="onCancel()">Cancelar</button>
+        <button class="btn primary" type="button" (click)="onReload()">Recargar</button>
+      </div>
+    </div>
+  </div>
+}

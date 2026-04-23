@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;0b8eaf4efc082689f4f52fcf987c9ec87d7d8b5ccdc8cbf50297844afb1e276d;/home/jhonathan-aparicio/cotizador-de-danos/cotizador-danos-web/src/app/shared/ui/badge/badge.component.ts"],
+  "sourcesContent": [":host { display: contents; }"],
+  "mappings": ";AAAA;AAAQ,WAAS;AAAU;",
+  "names": []
+}

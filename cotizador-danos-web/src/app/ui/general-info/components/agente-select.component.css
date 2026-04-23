@@ -1,0 +1,12 @@
+.agente-loading {
+  display: flex;
+  align-items: center;
+  color: var(--ohs-fg-muted);
+  font-style: italic;
+}
+
+.agente-error {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}

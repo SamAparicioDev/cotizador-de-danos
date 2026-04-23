@@ -1,0 +1,57 @@
+<div class="app">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="/assets/logo-mark.svg" alt="OHS" class="mark" />
+      <div>
+        <div class="wm">OHS</div>
+        <div class="sub">SEGUROS</div>
+      </div>
+    </div>
+
+    @for (group of navGroups; track group.label) {
+      <div class="group">{{ group.label }}</div>
+      @for (item of group.items; track item.id) {
+        <a
+          class="item"
+          [routerLink]="item.route"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: item.route === '/cotizador' }"
+        >
+          <lucide-icon [name]="item.icon" [size]="16" [strokeWidth]="1.5" />
+          <span>{{ item.label }}</span>
+        </a>
+      }
+    }
+
+    <div class="foot">
+      <div class="avatar">{{ userInitials }}</div>
+      <div>
+        <div class="uname">{{ userName }}</div>
+        <div class="urole">{{ userRole }}</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main content area -->
+  <main>
+    <header class="topbar">
+      <div class="crumbs">
+        <span>Cotizador</span>
+        <lucide-icon name="chevron-right" [size]="14" [strokeWidth]="1.5" />
+        <span class="here">{{ crumb }}</span>
+      </div>
+      <div class="spacer"></div>
+      <div class="search" role="button" aria-label="Buscar cotización, NIT, folio">
+        <lucide-icon name="search" [size]="14" [strokeWidth]="1.5" />
+        <span>Buscar cotización, NIT, folio…</span>
+        <span class="kbd">⌘K</span>
+      </div>
+      <button class="btn secondary sm icon-only" aria-label="Notificaciones">
+        <lucide-icon name="bell" [size]="14" [strokeWidth]="1.5" />
+      </button>
+    </header>
+
+    <ng-content />
+  </main>
+</div>

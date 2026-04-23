@@ -1,0 +1,40 @@
+.page-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 860px;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.page-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ohs-fg);
+  margin: 0;
+}
+
+.page-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-alert {
+  margin: 0;
+}
+
+.form-card {
+  padding: 24px 28px;
+}

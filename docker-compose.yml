@@ -1,0 +1,72 @@
+services:
+
+  postgres:
+    image: postgres:16-alpine
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: ohs
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ohs_local}
+      POSTGRES_DB: ohs_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ohs -d ohs_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  plataforma-core-ohs:
+    build:
+      context: ./plataforma-core-ohs
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"
+    env_file:
+      - .env
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/ohs_db
+      SPRING_DATASOURCE_USERNAME: ohs
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-ohs_local}
+      JWT_SECRET: ${JWT_SECRET}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  plataforma-danos-back:
+    build:
+      context: ./plataforma-danos-back
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/ohs_db
+      SPRING_DATASOURCE_USERNAME: ohs
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-ohs_local}
+      JWT_SECRET: ${JWT_SECRET}
+      SERVICE_TOKEN: ${SERVICE_TOKEN}
+      CORE_OHS_URL: http://plataforma-core-ohs:8081/api
+    depends_on:
+      postgres:
+        condition: service_healthy
+      plataforma-core-ohs:
+        condition: service_started
+    restart: unless-stopped
+
+  cotizador-danos-web:
+    build:
+      context: ./cotizador-danos-web
+      dockerfile: Dockerfile
+    ports:
+      - "4200:80"
+    depends_on:
+      - plataforma-danos-back
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

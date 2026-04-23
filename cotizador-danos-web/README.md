@@ -1,0 +1,1 @@
+SPA para captura y consulta.

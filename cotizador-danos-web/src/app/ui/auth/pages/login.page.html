@@ -1,0 +1,65 @@
+<main class="login-container">
+  <div class="login-card">
+    <img src="/assets/logo.svg" alt="CDD Seguros Daños" class="login-logo" />
+    <h1 class="login-title">Iniciar sesión</h1>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+
+      @if (errorMessage()) {
+        <div class="alert alert-error" role="alert" data-testid="login-error">
+          {{ errorMessage() }}
+        </div>
+      }
+
+      <div class="field">
+        <label for="email" class="field-label">Correo electronico</label>
+        <input
+          id="email"
+          type="email"
+          formControlName="email"
+          class="field-input"
+          autocomplete="email"
+          data-testid="input-email"
+          [class.field-input--error]="form.get('email')?.invalid && form.get('email')?.touched"
+        />
+        @if (form.get('email')?.hasError('required') && form.get('email')?.touched) {
+          <span class="field-error">El email es obligatorio</span>
+        }
+        @if (form.get('email')?.hasError('email') && form.get('email')?.touched) {
+          <span class="field-error">Ingrese un email valido</span>
+        }
+      </div>
+
+      <div class="field">
+        <label for="password" class="field-label">Contrasena</label>
+        <input
+          id="password"
+          type="password"
+          formControlName="password"
+          class="field-input"
+          autocomplete="current-password"
+          data-testid="input-password"
+          [class.field-input--error]="form.get('password')?.invalid && form.get('password')?.touched"
+        />
+        @if (form.get('password')?.hasError('required') && form.get('password')?.touched) {
+          <span class="field-error">La contrasena es obligatoria</span>
+        }
+      </div>
+
+      <button
+        type="submit"
+        ohs-btn
+        variant="primary"
+        [disabled]="form.invalid || loading()"
+        data-testid="btn-login"
+      >
+        @if (loading()) {
+          Verificando...
+        } @else {
+          Ingresar
+        }
+      </button>
+
+    </form>
+  </div>
+</main>

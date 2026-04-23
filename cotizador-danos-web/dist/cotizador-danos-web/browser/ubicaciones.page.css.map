@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;72a5fb4734588b42bd63f1e44104c7cc6fafc5af3009bfe3f89147c4a30bb228;/home/jhonathan-aparicio/cotizador-de-danos/cotizador-danos-web/src/app/ui/quotes/pages/ubicaciones.page.ts"],
+  "sourcesContent": ["\n    .ubicaciones-page { padding:24px; max-width:900px; margin:0 auto; }\n    .page-title { font-size:22px; font-weight:700; margin-bottom:16px; }\n    .page-actions { margin-bottom:16px; }\n    .btn { padding:10px 20px; border:none; border-radius:4px; cursor:pointer; font-size:14px; }\n    .btn-primary { background:#0071bc; color:#fff; }\n    .btn-calcular { background:#2e7d32; color:#fff; padding:12px 28px; font-size:15px; margin-top:24px; }\n    .btn:disabled { opacity:0.5; cursor:not-allowed; }\n    .calcular-section { text-align:right; margin-top:16px; }\n  "],
+  "mappings": ";AACI,CAAC;AAAmB,WAAQ;AAAM,aAAU;AAAO,UAAO,EAAE;AAAM;AAClE,CAAC;AAAa,aAAU;AAAM,eAAY;AAAK,iBAAc;AAAM;AACnE,CAAC;AAAe,iBAAc;AAAM;AACpC,CAAC;AAAM,WAAQ,KAAK;AAAM,UAAO;AAAM,iBAAc;AAAK,UAAO;AAAS,aAAU;AAAM;AAC1F,CAAC;AAAc,cAAW;AAAS,SAAM;AAAM;AAC/C,CAAC;AAAe,cAAW;AAAS,SAAM;AAAM,WAAQ,KAAK;AAAM,aAAU;AAAM,cAAW;AAAM;AACpG,CAHC,GAGG;AAAY,WAAQ;AAAK,UAAO;AAAa;AACjD,CAAC;AAAmB,cAAW;AAAO,cAAW;AAAM;",
+  "names": []
+}

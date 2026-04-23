@@ -1,0 +1,306 @@
+/* ============================================================
+   OHS Seguros — Design Tokens
+   Base: 13px  •  Scale: 4px  •  Tone: modern enterprise, dense
+   ============================================================ */
+
+/* ---------- Fonts ---------- */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Serif:wght@400;600&display=swap');
+
+:root {
+  /* ---------- Color — Primary (Petrol) ---------- */
+  --ohs-primary-50:  #E6F2F1;
+  --ohs-primary-100: #C2DEDC;
+  --ohs-primary-200: #8FC1BE;
+  --ohs-primary-300: #5AA4A0;
+  --ohs-primary-400: #2B8783;
+  --ohs-primary-500: #15807C;
+  --ohs-primary-600: #0F6E6B;  /* brand */
+  --ohs-primary-700: #0A5855;
+  --ohs-primary-800: #074341;
+  --ohs-primary-900: #042C2B;
+
+  /* ---------- Color — Neutrals (warm slate) ---------- */
+  --ohs-neutral-0:   #FFFFFF;
+  --ohs-neutral-50:  #F6F7F9;
+  --ohs-neutral-100: #EDEFF3;
+  --ohs-neutral-150: #E3E6EC;
+  --ohs-neutral-200: #D5DAE2;
+  --ohs-neutral-300: #B4BBC7;
+  --ohs-neutral-400: #8A93A2;
+  --ohs-neutral-500: #606979;
+  --ohs-neutral-600: #454D5C;
+  --ohs-neutral-700: #323945;
+  --ohs-neutral-800: #1F252F;
+  --ohs-neutral-900: #0F1624;
+
+  /* ---------- Color — Semantic ---------- */
+  --ohs-success-50:  #E6F4EC;
+  --ohs-success-100: #C3E3D0;
+  --ohs-success-500: #1A8F57;
+  --ohs-success-600: #147A4A;
+  --ohs-success-700: #0F5E39;
+
+  --ohs-warning-50:  #FDF2E3;
+  --ohs-warning-100: #F7E0B9;
+  --ohs-warning-500: #CE7A1A;
+  --ohs-warning-600: #B5640D;
+  --ohs-warning-700: #8C4C06;
+
+  --ohs-danger-50:   #FBEAE8;
+  --ohs-danger-100:  #F3CBC6;
+  --ohs-danger-500:  #C6342B;
+  --ohs-danger-600:  #B0271F;
+  --ohs-danger-700:  #8A1C15;
+
+  --ohs-info-50:     #E7F0FA;
+  --ohs-info-100:    #C6D9EF;
+  --ohs-info-500:    #2670B8;
+  --ohs-info-600:    #1E5FA8;
+  --ohs-info-700:    #164A85;
+
+  /* ---------- Semantic role tokens ---------- */
+  --ohs-canvas:       var(--ohs-neutral-50);
+  --ohs-surface:      var(--ohs-neutral-0);
+  --ohs-surface-alt:  var(--ohs-neutral-100);
+  --ohs-surface-sunk: var(--ohs-neutral-50);
+
+  --ohs-fg:           var(--ohs-neutral-900);
+  --ohs-fg-strong:    var(--ohs-neutral-900);
+  --ohs-fg-default:   var(--ohs-neutral-800);
+  --ohs-fg-muted:     var(--ohs-neutral-500);
+  --ohs-fg-subtle:    var(--ohs-neutral-400);
+  --ohs-fg-onbrand:   var(--ohs-neutral-0);
+
+  --ohs-border:           var(--ohs-neutral-200);
+  --ohs-border-strong:    var(--ohs-neutral-300);
+  --ohs-border-subtle:    var(--ohs-neutral-150);
+  --ohs-border-focus:     var(--ohs-primary-600);
+
+  --ohs-link:         var(--ohs-primary-600);
+  --ohs-link-hover:   var(--ohs-primary-700);
+
+  /* ---------- Typography ---------- */
+  --font-sans:   'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:   'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --font-serif:  'IBM Plex Serif', 'Source Serif 4', Georgia, serif;
+
+  /* Scale (px values — compact enterprise) */
+  --fs-11: 11px;
+  --fs-12: 12px;
+  --fs-13: 13px;  /* base */
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-22: 22px;
+  --fs-28: 28px;
+  --fs-36: 36px;
+
+  /* Line heights */
+  --lh-tight:   1.2;
+  --lh-snug:    1.35;
+  --lh-normal:  1.4;
+  --lh-relaxed: 1.55;
+
+  /* Weights */
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  /* Letter-spacing */
+  --ls-tight:   -0.01em;
+  --ls-normal:  0;
+  --ls-caps:    0.06em;
+
+  /* ---------- Spacing (4px-based) ---------- */
+  --space-0:   0;
+  --space-1:   2px;
+  --space-2:   4px;
+  --space-3:   6px;
+  --space-4:   8px;
+  --space-5:   12px;
+  --space-6:   16px;
+  --space-7:   20px;
+  --space-8:   24px;
+  --space-9:   32px;
+  --space-10:  40px;
+  --space-11:  48px;
+  --space-12:  64px;
+
+  /* ---------- Radii ---------- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-xs: 0 1px 1px rgba(15, 22, 36, 0.04);
+  --shadow-sm: 0 1px 2px rgba(15, 22, 36, 0.06), 0 1px 1px rgba(15, 22, 36, 0.04);
+  --shadow-md: 0 6px 16px -4px rgba(15, 22, 36, 0.10), 0 2px 4px rgba(15, 22, 36, 0.06);
+  --shadow-lg: 0 16px 32px -8px rgba(15, 22, 36, 0.14), 0 4px 8px -2px rgba(15, 22, 36, 0.08);
+  --shadow-focus: 0 0 0 2px var(--ohs-surface), 0 0 0 4px var(--ohs-primary-600);
+  --shadow-inset: inset 0 1px 0 rgba(15, 22, 36, 0.04);
+
+  /* ---------- Dimensions ---------- */
+  --h-input:      32px;
+  --h-input-sm:   28px;
+  --h-input-lg:   40px;
+  --h-row-table:  36px;
+  --h-row-table-dense: 32px;
+  --h-topbar:     52px;
+  --w-sidebar:    240px;
+  --w-sidebar-collapsed: 64px;
+  --w-content-max: 1440px;
+  --w-form-max:    960px;
+
+  /* ---------- Motion ---------- */
+  --dur-quick:  120ms;
+  --dur-base:   180ms;
+  --dur-slow:   260ms;
+  --ease-standard:  cubic-bezier(0.2, 0, 0, 1);
+  --ease-accelerate: cubic-bezier(0.4, 0, 1, 1);
+  --ease-decelerate: cubic-bezier(0, 0, 0.2, 1);
+
+  /* ---------- Z-index ---------- */
+  --z-base:     0;
+  --z-sticky:   100;
+  --z-dropdown: 200;
+  --z-modal:    400;
+  --z-toast:    500;
+}
+
+/* ============================================================
+   Base elements — semantic defaults
+   ============================================================ */
+
+html {
+  font-size: var(--fs-13);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  font-weight: var(--fw-regular);
+  color: var(--ohs-fg-default);
+  background: var(--ohs-canvas);
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+}
+
+/* Display / headings — sentence case, tight tracking at large sizes */
+h1, .h1 {
+  font-size: var(--fs-28);
+  line-height: var(--lh-tight);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-tight);
+  color: var(--ohs-fg-strong);
+  margin: 0;
+}
+h2, .h2 {
+  font-size: var(--fs-22);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-tight);
+  color: var(--ohs-fg-strong);
+  margin: 0;
+}
+h3, .h3 {
+  font-size: var(--fs-18);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--ohs-fg-strong);
+  margin: 0;
+}
+h4, .h4 {
+  font-size: var(--fs-16);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--ohs-fg-strong);
+  margin: 0;
+}
+h5, .h5 {
+  font-size: var(--fs-14);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--ohs-fg-strong);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  font-size: var(--fs-13);
+  line-height: var(--lh-normal);
+  color: var(--ohs-fg-default);
+}
+
+small, .text-sm {
+  font-size: var(--fs-12);
+  line-height: var(--lh-snug);
+}
+.text-xs {
+  font-size: var(--fs-11);
+  line-height: var(--lh-snug);
+}
+
+.text-muted   { color: var(--ohs-fg-muted); }
+.text-subtle  { color: var(--ohs-fg-subtle); }
+.text-strong  { color: var(--ohs-fg-strong); font-weight: var(--fw-semibold); }
+
+/* Mono for all financial / ID data */
+code, kbd, samp, pre, .mono, .num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'zero';
+}
+.num {
+  font-size: var(--fs-13);
+}
+
+/* ALL CAPS micro-label (status badges, table metadata) */
+.eyebrow, .caps {
+  font-size: var(--fs-11);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--ohs-fg-muted);
+}
+
+a {
+  color: var(--ohs-link);
+  text-decoration: none;
+  transition: color var(--dur-quick) var(--ease-standard);
+}
+a:hover { color: var(--ohs-link-hover); text-decoration: underline; text-underline-offset: 2px; }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--ohs-border);
+  margin: var(--space-6) 0;
+}
+
+/* Focus ring — universal */
+*:focus-visible {
+  outline: 2px solid var(--ohs-primary-600);
+  outline-offset: 2px;
+  border-radius: var(--radius-xs);
+}
+
+/* Selection */
+::selection {
+  background: var(--ohs-primary-100);
+  color: var(--ohs-primary-900);
+}
+
+/* Scrollbars (webkit) — discreet */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: var(--ohs-neutral-200);
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--ohs-canvas);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--ohs-neutral-300); }

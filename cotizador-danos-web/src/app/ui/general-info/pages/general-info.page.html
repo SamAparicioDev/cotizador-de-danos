@@ -1,0 +1,43 @@
+<ohs-shell [crumb]="'Cotizaciones / ' + folio() + ' / Datos Generales'">
+  <div class="page-content">
+
+    <!-- Topbar breadcrumb + estado -->
+    <div class="page-header">
+      <div class="page-header-left">
+        <h1 class="page-title">Datos Generales</h1>
+        <div class="page-meta">
+          <span class="text-muted mono text-sm">{{ folio() }}</span>
+          @if (cotizacion(); as cot) {
+            <span class="badge {{ badgeClass(cot.estadoCotizacion) }}">{{ cot.estadoCotizacion }}</span>
+          }
+        </div>
+      </div>
+    </div>
+
+    <!-- Error banner -->
+    @if (error()) {
+      <div class="alert alert-error page-alert">{{ error() }}</div>
+    }
+
+    <!-- Form card -->
+    <div class="card form-card">
+      <app-datos-generales-form
+        [cotizacion]="cotizacion()"
+        [agentes]="agentes()"
+        [agentesLoading]="agentesLoading()"
+        [agentesError]="agentesError()"
+        [saving]="saving()"
+        (save)="onSave($event)"
+        (retryLoadAgentes)="loadAgentes()"
+      />
+    </div>
+
+  </div>
+</ohs-shell>
+
+<!-- Conflict modal -->
+<app-conflict-modal
+  [isOpen]="showConflictModal()"
+  (reload)="onReloadConflict()"
+  (cancel)="onCancelConflict()"
+/>

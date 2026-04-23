@@ -1,0 +1,5 @@
+/* OHS Seguros — Global styles
+   Import order matters: tokens first, then kit, then overrides. */
+
+@import './tokens.css';
+@import './kit.css';

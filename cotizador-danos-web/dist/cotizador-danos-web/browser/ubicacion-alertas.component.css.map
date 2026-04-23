@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;30d28e8014dc583b9c15bcd9c9a66dd1530112b2adb572644f3e3718f075e0ae;/home/jhonathan-aparicio/cotizador-de-danos/cotizador-danos-web/src/app/ui/quotes/components/ubicacion-alertas.component.ts"],
+  "sourcesContent": ["\n    .ubicacion-alertas { display:flex; align-items:center; gap:8px; padding:10px 14px; background:#fff3e0; border-left:4px solid #ff9800; border-radius:4px; margin-bottom:12px; color:#e65100; font-size:14px; }\n    .alertas-icon { font-size:16px; }\n  "],
+  "mappings": ";AACI,CAAC;AAAoB,WAAQ;AAAM,eAAY;AAAQ,OAAI;AAAK,WAAQ,KAAK;AAAM,cAAW;AAAS,eAAY,IAAI,MAAM;AAAS,iBAAc;AAAK,iBAAc;AAAM,SAAM;AAAS,aAAU;AAAM;AAC5M,CAAC;AAAe,aAAU;AAAM;",
+  "names": []
+}

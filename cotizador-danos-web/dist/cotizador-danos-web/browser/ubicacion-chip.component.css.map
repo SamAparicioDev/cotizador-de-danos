@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;e60c27dd6981555493b8d428677712399bca8a3eab38e61b9dc1e2fe586219c1;/home/jhonathan-aparicio/cotizador-de-danos/cotizador-danos-web/src/app/ui/quotes/components/ubicacion-chip.component.ts"],
+  "sourcesContent": ["\n    .loc-chip { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:4px; font-size:13px; }\n    .loc-chip--completa { background:#e6f4ea; color:#2e7d32; }\n    .loc-chip--incompleta { background:#fff3e0; color:#e65100; }\n    .loc-chip__badge { font-size:11px; font-weight:600; text-transform:uppercase; }\n  "],
+  "mappings": ";AACI,CAAC;AAAW,WAAQ;AAAa,eAAY;AAAQ,OAAI;AAAK,WAAQ,IAAI;AAAM,iBAAc;AAAK,aAAU;AAAM;AACnH,CAAC;AAAqB,cAAW;AAAS,SAAM;AAAS;AACzD,CAAC;AAAuB,cAAW;AAAS,SAAM;AAAS;AAC3D,CAAC;AAAkB,aAAU;AAAM,eAAY;AAAK,kBAAe;AAAW;",
+  "names": []
+}

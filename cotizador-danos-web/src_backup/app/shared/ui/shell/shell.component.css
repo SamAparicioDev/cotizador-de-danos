@@ -1,0 +1,11 @@
+/* Shell uses global .app, .sidebar, .topbar from kit.css.
+   Component-scoped overrides only. */
+
+:host {
+  display: contents;
+}
+
+.mark {
+  width: 28px;
+  height: 28px;
+}

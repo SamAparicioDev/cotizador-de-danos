@@ -1,0 +1,26 @@
+<div class="field">
+  <label class="field-label" for="agente-select">Agente</label>
+
+  @if (loading) {
+    <div class="field-input agente-loading">Cargando agentes...</div>
+  } @else if (errorMsg) {
+    <div class="agente-error">
+      <p class="field-error">{{ errorMsg }}</p>
+      <button class="btn secondary sm" type="button" (click)="onRetry()">Reintentar</button>
+    </div>
+  } @else {
+    <select
+      id="agente-select"
+      class="field-input"
+      [value]="value"
+      (change)="onChange($event)"
+    >
+      <option value="">Seleccione un agente</option>
+      @for (agente of agentes; track agente.id) {
+        <option [value]="agente.id" [disabled]="!agente.activo">
+          {{ agente.nombre }}{{ !agente.activo ? ' (inactivo)' : '' }}
+        </option>
+      }
+    </select>
+  }
+</div>

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/shared/ui/shell/shell.component.css"],
+  "sourcesContent": ["/* Shell uses global .app, .sidebar, .topbar from kit.css.\n   Component-scoped overrides only. */\n\n:host {\n  display: contents;\n}\n\n.mark {\n  width: 28px;\n  height: 28px;\n}\n"],
+  "mappings": ";AAGA;AACE,WAAS;AACX;AAEA,CAAC;AACC,SAAO;AACP,UAAQ;AACV;",
+  "names": []
+}

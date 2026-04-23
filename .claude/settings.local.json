@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv gestion-folio-cotizacion.spec.md SPEC-002-gestion-folio-cotizacion.spec.md)",
+      "Bash(mv datos-generales-asegurado.spec.md SPEC-003-datos-generales-asegurado.spec.md)",
+      "Bash(mv gestion-ubicaciones-layout.spec.md SPEC-004-gestion-ubicaciones-layout.spec.md)",
+      "Bash(mv coberturas-y-garantias.spec.md SPEC-005-coberturas-y-garantias.spec.md)",
+      "Bash(mv calculo-prima-neta-comercial.spec.md SPEC-006-calculo-prima-neta-comercial.spec.md)"
+    ]
+  }
+}

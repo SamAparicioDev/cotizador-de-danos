@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/ui/general-info/components/datos-generales-form.component.css"],
+  "sourcesContent": [".datos-form {\n  display: flex;\n  flex-direction: column;\n  gap: 24px;\n}\n\n.form-section {\n  border: none;\n  padding: 0;\n  margin: 0;\n  display: flex;\n  flex-direction: column;\n  gap: 16px;\n}\n\n.section-title {\n  font-size: 13px;\n  font-weight: 600;\n  color: var(--ohs-neutral-700);\n  padding: 0 0 4px 0;\n  border-bottom: 1px solid var(--ohs-border);\n  margin-bottom: 4px;\n  width: 100%;\n}\n\n.fields-grid {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 16px;\n}\n\n.field--full {\n  grid-column: 1 / -1;\n}\n\n.form-actions {\n  display: flex;\n  justify-content: flex-end;\n  padding-top: 8px;\n  border-top: 1px solid var(--ohs-border);\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,WAAS;AACT,kBAAgB;AAChB,OAAK;AACP;AAEA,CAAC;AACC,UAAQ;AACR,WAAS;AACT,UAAQ;AACR,WAAS;AACT,kBAAgB;AAChB,OAAK;AACP;AAEA,CAAC;AACC,aAAW;AACX,eAAa;AACb,SAAO,IAAI;AACX,WAAS,EAAE,EAAE,IAAI;AACjB,iBAAe,IAAI,MAAM,IAAI;AAC7B,iBAAe;AACf,SAAO;AACT;AAEA,CAAC;AACC,WAAS;AACT,yBAAuB,IAAI;AAC3B,OAAK;AACP;AAEA,CAAC;AACC,eAAa,EAAE,EAAE;AACnB;AAEA,CAAC;AACC,WAAS;AACT,mBAAiB;AACjB,eAAa;AACb,cAAY,IAAI,MAAM,IAAI;AAC5B;",
+  "names": []
+}

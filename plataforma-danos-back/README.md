@@ -1,0 +1,1 @@
+Backend principal que administra la cotización.

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/ui/general-info/components/vigencia-section.component.css"],
+  "sourcesContent": [".vigencia-section {\n  display: flex;\n  flex-direction: column;\n  gap: 12px;\n}\n\n.section-title {\n  font-size: 13px;\n  font-weight: 600;\n  color: var(--ohs-neutral-700);\n  margin: 0;\n}\n\n.vigencia-fields {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 16px;\n}\n\n.duracion-info {\n  font-size: 12px;\n  color: var(--ohs-fg-muted);\n}\n\n.vigencia-warning {\n  margin: 0;\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,WAAS;AACT,kBAAgB;AAChB,OAAK;AACP;AAEA,CAAC;AACC,aAAW;AACX,eAAa;AACb,SAAO,IAAI;AACX,UAAQ;AACV;AAEA,CAAC;AACC,WAAS;AACT,yBAAuB,IAAI;AAC3B,OAAK;AACP;AAEA,CAAC;AACC,aAAW;AACX,SAAO,IAAI;AACb;AAEA,CAAC;AACC,UAAQ;AACV;",
+  "names": []
+}

@@ -1,0 +1,13 @@
+<div class="stepper">
+  @for (step of steps; track step.label; let i = $index, last = $last) {
+    <div class="step" [ngClass]="stepState(i)">
+      <span class="dot">
+        @if (stepState(i) === 'done') { ✓ } @else { {{ i + 1 }} }
+      </span>
+      <span class="label">{{ step.label }}</span>
+    </div>
+    @if (!last) {
+      <div class="bar" [class.done]="i < currentStep"></div>
+    }
+  }
+</div>

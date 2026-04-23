@@ -1,0 +1,63 @@
+/* Shell uses global .app, .sidebar, .topbar from kit.css.
+   Component-scoped overrides only. */
+
+:host {
+  display: contents;
+}
+
+.mark {
+  width: 28px;
+  height: 28px;
+}
+
+/* Ítem deshabilitado (feature no implementado aún) */
+.sidebar .item--disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Badge "Próx." dentro del ítem */
+.item-badge {
+  margin-left: auto;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--ohs-neutral-200, #e5e7eb);
+  color: var(--ohs-neutral-500, #6b7280);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+/* Contenedor de texto en el footer */
+.foot-info {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Botón de logout en el footer */
+.btn-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 8px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  color: var(--ohs-fg-muted);
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.btn-logout:hover {
+  background: var(--ohs-danger-50, #fef2f2);
+  color: var(--ohs-danger-600, #dc2626);
+}
+

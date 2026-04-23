@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;438100c060a7e9fdc560aecf4d986d3768687feac9ee5f7cb328fdd36ce14a8d;/home/jhonathan-aparicio/cotizador-de-danos/cotizador-danos-web/src/app/ui/quotes/components/ubicaciones-grid.component.ts"],
+  "sourcesContent": ["\n    .grid-table { width:100%; border-collapse:collapse; }\n    .grid-table th, .grid-table td { padding:10px 12px; border-bottom:1px solid #e0e0e0; text-align:left; font-size:14px; }\n    .grid-table th { background:#f5f5f5; font-weight:600; }\n    .grid-loading, .grid-empty { padding:20px; text-align:center; color:#888; }\n    .actions-cell { display:flex; gap:8px; }\n    .btn-action { padding:4px 10px; border:none; border-radius:4px; cursor:pointer; font-size:13px; }\n    .btn-edit { background:#0071bc; color:#fff; }\n    .btn-delete { background:#c62828; color:#fff; }\n  "],
+  "mappings": ";AACI,CAAC;AAAa,SAAM;AAAM,mBAAgB;AAAU;AACpD,CADC,WACW;AAAI,CADf,WAC2B;AAAK,WAAQ,KAAK;AAAM,iBAAc,IAAI,MAAM;AAAS,cAAW;AAAM,aAAU;AAAM;AACtH,CAFC,WAEW;AAAK,cAAW;AAAS,eAAY;AAAK;AACtD,CAAC;AAAc,CAAC;AAAa,WAAQ;AAAM,cAAW;AAAQ,SAAM;AAAM;AAC1E,CAAC;AAAe,WAAQ;AAAM,OAAI;AAAK;AACvC,CAAC;AAAa,WAAQ,IAAI;AAAM,UAAO;AAAM,iBAAc;AAAK,UAAO;AAAS,aAAU;AAAM;AAChG,CAAC;AAAW,cAAW;AAAS,SAAM;AAAM;AAC5C,CAAC;AAAa,cAAW;AAAS,SAAM;AAAM;",
+  "names": []
+}

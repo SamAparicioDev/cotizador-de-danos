@@ -1,0 +1,4 @@
+- [SPEC-005 coberturas y garantias implementada](project_spec005.md) — Coberturas/garantías JSONB, FireTariffHttpAdapter, CoverageController, TechnicalInfoPage; 13+ tests
+- [SPEC-007 implementacion completada](project_spec007.md) — Proyecto Spring Boot completo creado desde cero en plataforma-core-ohs: 4 dominios, JWT, 4 controllers REST, 19+ tests
+- [SPEC-008 autenticacion y roles implementada](project_spec008.md) — JWT + Spring Security en plataforma-danos-back + Angular guards/interceptor; 15 tests BE, 12 tests FE
+- [Perfil de usuario Jhonathan Aparicio](user_profile.md) — Java 21 + hexagonal, sprint-01 es base de features, dos backends en el proyecto

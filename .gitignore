@@ -1,0 +1,11 @@
+# Gradle
+.gradle/
+bin/
+build/
+
+# Node
+node_modules/
+package-lock.json
+
+# Secrets
+.env

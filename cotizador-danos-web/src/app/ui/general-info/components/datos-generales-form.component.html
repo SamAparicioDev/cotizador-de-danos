@@ -1,0 +1,114 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()" class="datos-form" novalidate>
+
+  <!-- Datos del asegurado -->
+  <fieldset class="form-section">
+    <legend class="section-title">Datos del asegurado</legend>
+
+    <div class="fields-grid">
+      <div class="field">
+        <label class="field-label" for="nombre-asegurado">Nombre del asegurado</label>
+        <input
+          id="nombre-asegurado"
+          class="field-input"
+          [class.field-input--error]="fieldHasError('nombreAsegurado')"
+          type="text"
+          formControlName="nombreAsegurado"
+          placeholder="Nombre completo"
+          autocomplete="off"
+        />
+        @if (fieldHasError('nombreAsegurado', 'required')) {
+          <span class="field-error">El nombre es obligatorio.</span>
+        }
+        @if (fieldHasError('nombreAsegurado', 'minlength')) {
+          <span class="field-error">Minimo 2 caracteres.</span>
+        }
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="tipo-id">Tipo de identificacion</label>
+        <select
+          id="tipo-id"
+          class="field-input"
+          formControlName="tipoIdentificacion"
+        >
+          <option value="CEDULA">Cedula</option>
+          <option value="NIT">NIT</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="numero-id">Numero de identificacion</label>
+        <input
+          id="numero-id"
+          class="field-input mono"
+          [class.field-input--error]="fieldHasError('numeroIdentificacion')"
+          type="text"
+          formControlName="numeroIdentificacion"
+          [placeholder]="tipoId === 'NIT' ? '9 digitos' : '8-10 digitos'"
+          autocomplete="off"
+        />
+        @if (fieldHasError('numeroIdentificacion', 'required')) {
+          <span class="field-error">El numero de identificacion es obligatorio.</span>
+        }
+        @if (fieldHasError('numeroIdentificacion', 'cedula')) {
+          <span class="field-error">La cedula debe tener entre 8 y 10 digitos.</span>
+        }
+        @if (fieldHasError('numeroIdentificacion', 'nit')) {
+          <span class="field-error">El NIT debe tener exactamente 9 digitos.</span>
+        }
+      </div>
+
+      <div class="field field--full">
+        <label class="field-label" for="domicilio">Domicilio</label>
+        <input
+          id="domicilio"
+          class="field-input"
+          [class.field-input--error]="fieldHasError('domicilio')"
+          type="text"
+          formControlName="domicilio"
+          placeholder="Direccion completa"
+          autocomplete="off"
+        />
+        @if (fieldHasError('domicilio', 'required')) {
+          <span class="field-error">El domicilio es obligatorio.</span>
+        }
+        @if (fieldHasError('domicilio', 'minlength')) {
+          <span class="field-error">Minimo 5 caracteres.</span>
+        }
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- Agente -->
+  <fieldset class="form-section">
+    <legend class="section-title">Agente responsable</legend>
+    <app-agente-select
+      [agentes]="agentes"
+      [value]="agenteId()"
+      [loading]="agentesLoading"
+      [errorMsg]="agentesError"
+      (valueChange)="onAgenteChange($event)"
+      (retryLoad)="onRetryAgentes()"
+    />
+  </fieldset>
+
+  <!-- Vigencia -->
+  <fieldset class="form-section">
+    <legend class="section-title">Vigencia de la poliza</legend>
+    <app-vigencia-section
+      [fechaInicio]="fechaInicio()"
+      [fechaFin]="fechaFin()"
+      (fechasChange)="onFechasChange($event)"
+    />
+  </fieldset>
+
+  <!-- Actions -->
+  <div class="form-actions">
+    <button
+      class="btn primary"
+      type="submit"
+      [disabled]="formInvalid || saving"
+    >{{ saving ? 'Guardando...' : 'Guardar y continuar' }}</button>
+  </div>
+
+</form>

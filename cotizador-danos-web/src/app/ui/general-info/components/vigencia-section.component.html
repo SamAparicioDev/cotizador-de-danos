@@ -1,0 +1,43 @@
+<div class="vigencia-section">
+  <h3 class="section-title">Vigencia</h3>
+
+  <div class="vigencia-fields">
+    <div class="field">
+      <label class="field-label" for="fecha-inicio">Fecha de inicio</label>
+      <input
+        id="fecha-inicio"
+        class="field-input"
+        type="date"
+        [min]="today"
+        [ngModel]="inicioLocal()"
+        (ngModelChange)="onInicioChange($event)"
+        name="fechaInicio"
+      />
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="fecha-fin">Fecha de fin</label>
+      <input
+        id="fecha-fin"
+        class="field-input"
+        type="date"
+        [min]="minFechaFin()"
+        [ngModel]="finLocal()"
+        (ngModelChange)="onFinChange($event)"
+        name="fechaFin"
+      />
+    </div>
+  </div>
+
+  @if (diasCobertura() > 0) {
+    <p class="duracion-info">
+      Duracion: <span class="mono font-medium">{{ diasCobertura() }}</span> dias
+    </p>
+  }
+
+  @if (vigenciaCorta()) {
+    <p class="alert alert-warning vigencia-warning">
+      La vigencia minima es de 30 dias.
+    </p>
+  }
+</div>
